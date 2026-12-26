@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "starlight-theme",
+  "displayName": "Starlight",
+  "version": "1.2.0",
+  "description": "Live CSS-animated dark theme built from the Starlight / Hail Mary artwork, with streaming gold-and-violet starlight streaks, WCAG AA palette, and matching CLI scheme.",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "theme",
+    "dark",
+    "starlight",
+    "space",
+    "gold",
+    "violet"
+  ],
+  "homepage": "https://github.com/senku14x/antigravity-starlight-theme",
+  "repository": "https://github.com/senku14x/antigravity-starlight-theme"
+}
